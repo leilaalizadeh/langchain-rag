@@ -1,0 +1,9 @@
+# LangChain is split into small packages: install only the parts you use.
+langchain>=1.0               # the core framework + agents (create_agent)
+langchain-text-splitters>=1.0  # cutting documents into chunks
+langchain-huggingface>=1.0   # embeddings with a local Hugging Face model
+sentence-transformers>=3.0   #   (the library that runs that model)
+langchain-chroma>=1.0        # Chroma vector database
+langchain-ollama>=1.0        # local LLMs through Ollama
+pypdf>=4.0                   # reading PDFs
+pytest>=8.0                  # tests

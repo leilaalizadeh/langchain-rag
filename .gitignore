@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Generated vector database (rebuild with the scripts)
+chroma_db/
+
+# OS / editor
+.DS_Store
+.vscode/
