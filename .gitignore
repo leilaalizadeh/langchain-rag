@@ -13,3 +13,4 @@ chroma_db/
 # OS / editor
 .DS_Store
 .vscode/
+docs/
